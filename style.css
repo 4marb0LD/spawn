@@ -1,0 +1,29 @@
+.box {
+  width: 1000px;
+  height: 1000px;
+  background-color: black;
+}
+.item {
+  background-color: rgb(224, 220, 228);
+}
+.item1 {
+  background-color: aqua;
+}
+
+.box {
+  display: grid;
+  grid-template-columns: repeat(4, 100px);
+  gap: 20px;
+  grid-template-rows: repeat(2, 100px);
+}
+.item:first-child {
+  grid-column-start: 1;
+  grid-column-end: 3;
+  display: grid;
+  gap: 5px;
+  grid-tepmplate-columns: repeat(4, 20%);
+}
+.item1:first-child {
+  grid-column-start: 1;
+  grid-column-end: 3;
+}

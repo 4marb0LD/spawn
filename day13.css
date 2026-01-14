@@ -1,0 +1,13 @@
+.box {
+  background-color: purple;
+  width: 100px;
+  height: 100px;
+}
+body {
+  background-color: red;
+}
+@media only screen and (max-width: 600px) {
+  body {
+    background-color: green;
+  }
+}

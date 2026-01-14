@@ -1,0 +1,51 @@
+.box,
+.stuff,
+.crate {
+  background-color: black;
+  width: 200px;
+  height: 50px;
+  border-radius: 35px;
+}
+
+.strat {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 5px;
+  animation-delay: 3s;
+}
+.strat:hover .stuff {
+  display: none;
+  transition: 1s;
+}
+.strat:hover .box {
+  background-color: red;
+  transform: rotate(45deg) translate(28px, 28px);
+  transition: 1s;
+}
+.strat:hover .crate {
+  background-color: blue;
+  transform: rotate(-45deg) translate(8px, -8px);
+  transition: 1s;
+}
+body {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+}
+.cactus {
+  display: flex;
+  background-color: seagreen;
+  width: 200px;
+  height: 50px;
+  border-radius: 40px;
+}
+.cactus:hover {
+  background-color: green;
+  height: 100px;
+  width: 100px;
+  border-radius: 50%;
+  transition: 2s;
+}
